@@ -1,0 +1,67 @@
+[
+  {
+    "code": "IRQ",
+    "name": "العراق",
+    "capital": "بغداد",
+    "population": 40222503,
+    "area": 438317,
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "languages": ["العربية", "الكردية"],
+    "flag": "images/flags/iraq.png",
+    "tagline": "بلاد الرافدين",
+    "description": "العراق بلد غنى بتاريخ حضاري يعود لآلاف السنين، مع تراث ثقافي هام ومواقع أثرية كثيرة."
+  },
+  {
+    "code": "EGY",
+    "name": "مصر",
+    "capital": "القاهرة",
+    "population": 104124440,
+    "area": 1002450,
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "languages": ["العربية"],
+    "flag": "images/flags/egypt.png",
+    "tagline": "أم الدنيا",
+    "description": "مصر معروفة بتاريخها الفرعوني القديم ونهر النيل والثقافة الغنية."
+  },
+  {
+    "code": "USA",
+    "name": "الولايات المتحدة الأمريكية",
+    "capital": "واشنطن العاصمة",
+    "population": 331893745,
+    "area": 9833517,
+    "region": "Americas",
+    "subregion": "Northern America",
+    "languages": ["الإنجليزية"],
+    "flag": "images/flags/usa.png",
+    "tagline": "أكبر اقتصاد عالمي",
+    "description": "الولايات المتحدة دولة متعددة الثقافات، مع تنوع جغرافي واقتصادي كبير."
+  },
+  {
+    "code": "FRA",
+    "name": "فرنسا",
+    "capital": "باريس",
+    "population": 67081000,
+    "area": 551695,
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "languages": ["الفرنسية"],
+    "flag": "images/flags/france.png",
+    "tagline": "بلد الفن والحضارة",
+    "description": "فرنسا معروفة بثقافتها الغنية، تاريخها الفني، ومطبخها الشهير."
+  },
+  {
+    "code": "JPN",
+    "name": "اليابان",
+    "capital": "طوكيو",
+    "population": 125960000,
+    "area": 377975,
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "languages": ["اليابانية"],
+    "flag": "images/flags/japan.png",
+    "tagline": "تكنولوجيا وتقاليد",
+    "description": "اليابان دولة متقدمة تكنولوجياً مع تراث ثقافي غني وتقاليد مميزة."
+  }
+]

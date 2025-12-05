@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title id="pageTitle">تفاصيل البلد</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">دليل البلدان 🌍</a>
+      <nav class="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="countries.html">البلدان</a>
+        <a href="about.html">حول الموقع</a>
+      </nav>
+      <button id="menuToggle" class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <article id="countryDetail" class="country-detail">
+      <!-- سيمتلئ بمحتوى من script.js -->
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year3"></span> دليل البلدان.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script>
+    document.getElementById('year3').textContent = new Date().getFullYear();
+    // استخرج معرّف البلد من query string: ?id=IRQ
+    const params = new URLSearchParams(location.search);
+    const id = params.get('id');
+    if (!id) {
+      document.getElementById('countryDetail').innerHTML = '<p>لم يتم تحديد بلد. عُد إلى <a href="countries.html">قائمة البلدان</a>.</p>';
+    } else {
+      window.renderCountryDetail && window.renderCountryDetail(id);
+    }
+  </script>
+</body>
+</html>
